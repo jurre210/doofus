@@ -12,7 +12,7 @@ A stupid party game for you and up to three friends. You hang out in a garage, v
 
 `HOW TO PLAY.txt` in the folder explains how to play together over Steam or on the same Wi-Fi.
 
-From version 0.8 on the game updates itself: click **Update** on the title screen.
+The game updates itself: `Doofus.exe` opens a launcher with an **Update** button as soon as there is something new.
 
 ## Made with
 
