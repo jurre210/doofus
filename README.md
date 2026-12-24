@@ -16,7 +16,7 @@ Would you rather have a zip?
 
 If Windows says "Windows protected your PC", click **More info**, then **Run anyway**. That shows up because the files aren't signed.
 
-`HOW TO PLAY.txt` in the folder explains how to play together over Steam or on the same Wi-Fi.
+`HOW TO PLAY.txt` in the folder explains everything. In short: everybody starts Steam, one of you hosts and gets a party code like `GOOSE-42`, the others type it in.
 
 Without Kiosk the game updates itself too: `Doofus.exe` starts with a small window that has an **Update** button as soon as there is something new.
 
