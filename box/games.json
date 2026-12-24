@@ -1,0 +1,24 @@
+{
+ "box": {
+  "version": "1.0",
+  "exe": "https://github.com/jurre210/doofus/releases/download/box-1.0/GoofBox.exe",
+  "sha256": "8df1cf8d7d92f9d07a825c2df17f0bb77f35b6dd9f2239e97c078d34cd75f03f"
+ },
+ "games": [
+  {
+   "id": "doofus",
+   "name": "Doofus",
+   "tag": "2 to 4 friends, online",
+   "about": "A stupid party game. Vote for the next disaster in the garage, race ostriches, ride dirt bikes into a giant's mouth, and whoever is winning has to wear the crown.",
+   "latest": "https://github.com/jurre210/doofus/releases/latest/download/latest.json",
+   "exe": "Doofus.exe",
+   "folder": "Doofus",
+   "pictures": [
+    "art/doofus1.jpg",
+    "art/doofus4.jpg",
+    "art/doofus2.jpg",
+    "art/doofus3.jpg"
+   ]
+  }
+ ]
+}
