@@ -1,8 +1,8 @@
 {
  "box": {
-  "version": "1.0",
-  "exe": "https://github.com/jurre210/doofus/releases/download/box-1.0/GoofBox.exe",
-  "sha256": "8df1cf8d7d92f9d07a825c2df17f0bb77f35b6dd9f2239e97c078d34cd75f03f"
+  "version": "2.0",
+  "exe": "https://github.com/jurre210/doofus/releases/download/kiosk-2.0/Kiosk.exe",
+  "sha256": "3a3c2dffae71683d0214772dffef6539e1afc6928fba7ef9f48a31590400ee42"
  },
  "games": [
   {
@@ -18,6 +18,18 @@
     "art/doofus4.jpg",
     "art/doofus2.jpg",
     "art/doofus3.jpg"
+   ],
+   "color": "#F2A83B",
+   "shade": "#2E1C14",
+   "logo": "art/doofus_logo.png",
+   "art": [
+    "art/doofus1.jpg",
+    "art/doofus2.jpg",
+    "art/doofus3.jpg",
+    "art/doofus4.jpg",
+    "art/doofus5.jpg",
+    "art/doofus6.jpg",
+    "art/doofus7.jpg"
    ]
   }
  ]
