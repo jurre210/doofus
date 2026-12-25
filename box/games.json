@@ -1,8 +1,8 @@
 {
  "box": {
-  "version": "3.0",
-  "exe": "https://github.com/jurre210/doofus/releases/download/kiosk-3.0/Kiosk.exe",
-  "sha256": "4091daebfecb6bb330e84e7bf31347cfce1d9d041dddddc17cc36df05a564c4e"
+  "version": "4.0",
+  "exe": "https://github.com/jurre210/doofus/releases/download/fiasco-4.0/Fiasco.exe",
+  "sha256": "1938522c782c34f6dadfea660079bd1ebe503286afb1e014531415fd1aee4a2f"
  },
  "games": [
   {
@@ -31,7 +31,19 @@
     "art/doofus6.jpg",
     "art/doofus7.jpg"
    ],
-   "trailer": "https://github.com/jurre210/doofus/releases/download/kiosk-2.0/doofus_trailer.mp4"
+   "trailer": "https://github.com/jurre210/doofus/releases/download/kiosk-2.0/doofus_trailer.mp4",
+   "shots": [
+    "art/d_garage.jpg",
+    "art/d_moon.jpg",
+    "art/d_bus.jpg",
+    "art/d_cheese.jpg",
+    "art/d_ramp.jpg",
+    "art/d_fork.jpg",
+    "art/d_ball.jpg",
+    "art/d_city.jpg"
+   ],
+   "hero": "art/d_garage.jpg",
+   "cover": "art/d_cover.jpg"
   }
  ]
 }
