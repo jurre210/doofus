@@ -6,7 +6,7 @@ A stupid party game for you and up to three friends. You hang out in a garage, v
 
 ## Play it
 
-The easy way is **[Fiasco](https://github.com/jurre210/doofus/releases/download/fiasco-4.0/Fiasco.exe)** (Windows, 2.7 MB): one launcher for all the games. Open it, pick Doofus and press **Install**. It keeps the games up to date, and new ones show up by themselves. Still have Kiosk or Goof Box? Those turn into Fiasco on their own, your games come along.
+The easy way is **[Fiasco](https://github.com/jurre210/doofus/releases/download/fiasco-4.1/Fiasco.exe)** (Windows, 2.8 MB): one launcher for all the games. Open it, pick Doofus and press **Install**. It keeps the games up to date, and new ones show up by themselves. Still have Kiosk or Goof Box? Those turn into Fiasco on their own, your games come along.
 
 Would you rather have a zip?
 
