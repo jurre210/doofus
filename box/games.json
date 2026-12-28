@@ -44,6 +44,47 @@
    ],
    "hero": "art/d_garage.jpg",
    "cover": "art/d_cover.jpg"
+  },
+  {
+   "id": "junkco",
+   "name": "Junk & Co.",
+   "tag": "1 to 4 friends, online",
+   "about": "You're a raccoon with a rusty van and an empty shop. Buy old junk at a yard sale, scrub it, fix it, paint it, and haggle with geese, frogs and pigeons. No timer, and you can't lose.",
+   "latest": "https://github.com/jurre210/doofus/releases/download/junkco/latest.json",
+   "exe": "JunkCo.exe",
+   "folder": "JunkCo",
+   "pictures": [
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_room.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_street.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_crew.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_yard.jpg"
+   ],
+   "color": "#E8A33D",
+   "shade": "#2C1A10",
+   "logo": "https://github.com/jurre210/doofus/releases/download/junkco/jc1_logo.png",
+   "art": [
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_room.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_street.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_crew.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_yard.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_wash.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_paint.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_drive.jpg"
+   ],
+   "shots": [
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_street.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_room.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_wash.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_paint.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_haggle.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_yard.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_van.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_drive.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_night.jpg",
+    "https://github.com/jurre210/doofus/releases/download/junkco/jc1_crew.jpg"
+   ],
+   "hero": "https://github.com/jurre210/doofus/releases/download/junkco/jc1_room.jpg",
+   "cover": "https://github.com/jurre210/doofus/releases/download/junkco/jc1_cover.jpg"
   }
  ]
 }
