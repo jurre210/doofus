@@ -1,8 +1,8 @@
 {
  "box": {
-  "version": "4.1",
-  "exe": "https://github.com/jurre210/doofus/releases/download/fiasco-4.1/Fiasco.exe",
-  "sha256": "6585bc2798508e08d08cd44c03bece63e95bdfd3c8021dba89ca08785e5a4f87"
+  "version": "4.2",
+  "exe": "https://github.com/jurre210/doofus/releases/download/fiasco-4.2/Fiasco.exe",
+  "sha256": "a06c65976618023e9177637fa86f3e4088437ef7f17934df844d56ffd8fc133e"
  },
  "games": [
   {
