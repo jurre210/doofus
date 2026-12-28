@@ -1,8 +1,8 @@
 {
  "box": {
-  "version": "4.4",
-  "exe": "https://github.com/jurre210/doofus/releases/download/fiasco-4.4/Fiasco.exe",
-  "sha256": "9169b124f54a02b7ff5cecdb256567ce82079aedd88f035c12c0df0cc88b4c02"
+  "version": "4.5",
+  "exe": "https://github.com/jurre210/doofus/releases/download/fiasco-4.5/Fiasco.exe",
+  "sha256": "8a1abaceb79ba811e9e9247cfa89b171bddf0f845bc29a284b095e326333e7de"
  },
  "games": [
   {
@@ -49,32 +49,36 @@
    "id": "heavydough",
    "name": "Heavy Dough",
    "tag": "1 to 4 friends, online",
-   "about": "You are boxers, and at night you run a pizzeria. Punch the dough flat, build every pizza yourself, get it out of the oven in time and take it to the right table. What you earn makes you and the place better.",
+   "about": "You are boxers, and by day you run a pizzeria. Punch the dough flat, build every pizza yourself and get it to the right table before midnight. A rude guest? You have fists. And there is a boxing ring in the cellar.",
    "latest": "https://github.com/jurre210/doofus/releases/download/heavydough/latest.json",
    "exe": "HeavyDough.exe",
    "folder": "HeavyDough",
    "color": "#F0703E",
    "shade": "#34160F",
-   "logo": "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_logo.png",
+   "logo": "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_logo.png",
    "pictures": [
-    "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_room.jpg",
-    "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_crew.jpg",
-    "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_kitchen.jpg",
-    "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_oven.jpg"
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_square.jpg",
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_room.jpg",
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_ring.jpg",
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_crew.jpg",
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_oven.jpg"
    ],
    "shots": [
-    "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_room.jpg",
-    "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_crew.jpg",
-    "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_kitchen.jpg",
-    "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_punch.jpg",
-    "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_oven.jpg",
-    "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_pass.jpg",
-    "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_eat.jpg",
-    "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_night.jpg",
-    "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_street.jpg"
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_square.jpg",
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_room.jpg",
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_crew.jpg",
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_ring.jpg",
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_kitchen.jpg",
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_punch.jpg",
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_oven.jpg",
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_town.jpg",
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_eat.jpg",
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_street.jpg",
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_pass.jpg",
+    "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_night.jpg"
    ],
-   "hero": "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_room.jpg",
-   "cover": "https://github.com/jurre210/doofus/releases/download/heavydough/hd1_cover.jpg"
+   "hero": "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_square.jpg",
+   "cover": "https://github.com/jurre210/doofus/releases/download/heavydough/hd2_cover.jpg"
   }
  ]
 }
